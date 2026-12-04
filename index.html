@@ -58,7 +58,8 @@
         "sameAs": [
           "https://github.com/fahim-ling",
           "https://huggingface.co/fahim-ling",
-          "https://www.linkedin.com/in/fahim-ling"
+          "https://www.linkedin.com/in/fahim-ling",
+          "https://orcid.org/0009-0001-5383-1081"
         ],
         "knowsAbout": [
           "Computational Linguistics",
@@ -175,7 +176,7 @@
     .topnav-inner {
       max-width: 860px;
       margin: 0 auto;
-      padding: 0.6rem 0.65rem;
+      padding: 0.65rem 0.85rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -201,7 +202,7 @@
     .container {
       max-width: 860px;
       margin: 0 auto;
-      padding: 1.15rem 0.45rem 2.25rem;
+      padding: 1.25rem 0.75rem 2.25rem;
     }
 
     /* Hero: All 3 Identity Lines Aligned to Exact Same Width */
@@ -285,14 +286,20 @@
       justify-content: center;
       width: 100%;
       text-align: center;
-      padding: 0.56rem 0.45rem;
+      padding: 0.56rem 0.35rem;
       border-radius: 7px;
       background: var(--surface-alt);
       border: 1px solid var(--border);
       color: var(--text);
       font-weight: 600;
-      font-size: 0.86rem;
+      font-size: clamp(0.76rem, 2.4vw, 0.88rem);
       white-space: nowrap;
+    }
+    .btn.btn-soon {
+      color: var(--muted);
+      border-style: dashed;
+      opacity: 0.72;
+      cursor: default;
     }
     .btn:hover { border-color: var(--accent-blue); text-decoration: none; }
     .btn.primary {
@@ -316,7 +323,7 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 0.9rem 0.8rem;
+      padding: 0.95rem 0.9rem;
       margin-bottom: 0.85rem;
     }
     .card.featured {
@@ -455,11 +462,14 @@
         Designing human-verified linguistic datasets, Syloti Nagri (<code>ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ</code>, <code>U+A800–U+A82F</code>) orthography protocols, and modular AI research workbenches that bridge low-resource languages with modern NLP pipelines.
       </p>
       <div class="actions">
-        <a class="btn primary col-3" href="mailto:contact.fahim.ling@gmail.com">Email Me</a>
-        <a class="btn col-3" href="https://www.linkedin.com/in/fahim-ling" rel="me noopener" target="_blank">LinkedIn</a>
         <a class="btn col-3" href="https://github.com/fahim-ling" rel="me noopener" target="_blank">GitHub</a>
+        <a class="btn col-3" href="https://orcid.org/0009-0001-5383-1081" rel="me noopener" target="_blank">ORCID</a>
+        <a class="btn col-3" href="https://www.linkedin.com/in/fahim-ling" rel="me noopener" target="_blank">LinkedIn</a>
         <a class="btn col-2" href="https://huggingface.co/fahim-ling" rel="me noopener" target="_blank">Hugging Face</a>
+        <!-- Google Scholar ডামি বাটন: অ্যাকাউন্ট তৈরি হলে নিচের <span> মুছে <a class="btn col-2" href="YOUR_SCHOLAR_URL" rel="me noopener" target="_blank">Google Scholar</a> বসাবে -->
+        <span class="btn col-2 btn-soon" aria-disabled="true" title="Google Scholar profile coming soon">Google Scholar</span>
         <a class="btn col-2" href="https://sylhex-research.ai.studio/" rel="noopener" target="_blank">SYLHEX Research</a>
+        <a class="btn primary col-2" href="mailto:contact.fahim.ling@gmail.com">Email Me</a>
       </div>
     </header>
 
@@ -609,7 +619,7 @@
     </main>
 
     <footer>
-      Contact: <a href="mailto:contact.fahim.ling@gmail.com">contact.fahim.ling@gmail.com</a> · <a href="https://www.linkedin.com/in/fahim-ling" target="_blank" rel="noopener">LinkedIn</a> · Documentation &amp; Schema Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> · Portal Template Code under MIT · © 2026 Fahim Ahmed (<code>fahim-ling</code>).
+      Contact: <a href="mailto:contact.fahim.ling@gmail.com">contact.fahim.ling@gmail.com</a> · <a href="https://www.linkedin.com/in/fahim-ling" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://orcid.org/0009-0001-5383-1081" target="_blank" rel="noopener">ORCID</a> · Documentation &amp; Schema Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> · Portal Template Code under MIT · © 2026 Fahim Ahmed (<code>fahim-ling</code>).
     </footer>
   </div>
 </body>
