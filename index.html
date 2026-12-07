@@ -200,13 +200,18 @@
     }
     .brand span { color: var(--accent); }
     .nav-links {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
+      display: flex;
+      flex-wrap: nowrap;
       width: 100%;
       align-items: center;
-      text-align: center;
-      gap: 0.25rem;
-      font-size: clamp(0.68rem, 2.25vw, 0.86rem);
+      justify-content: space-between;
+      gap: 0.35rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+      font-size: clamp(0.63rem, 2.05vw, 0.84rem);
+    }
+    .nav-links::-webkit-scrollbar {
+      display: none;
     }
     .nav-links a {
       color: var(--muted);
@@ -481,6 +486,10 @@
     }
 
     .card-links {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.28rem;
       font-size: 0.9rem;
       font-weight: 500;
     }
@@ -508,6 +517,51 @@
       border: 1px solid var(--border);
       padding: 0.2rem 0.55rem;
       border-radius: 6px;
+    }
+
+    .cert-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .cert-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+      padding: 0.48rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+      flex-wrap: wrap;
+    }
+    .cert-row:last-child {
+      border-bottom: none;
+    }
+    .cert-title {
+      color: #f3f7fb;
+      font-weight: 600;
+    }
+    .cert-right {
+      color: var(--muted);
+      font-size: 0.82rem;
+      white-space: nowrap;
+    }
+    details.cert-toggle {
+      margin-top: 0.55rem;
+    }
+    details.cert-toggle summary {
+      cursor: pointer;
+      color: var(--accent, #60a5fa);
+      font-size: 0.86rem;
+      font-weight: 500;
+      list-style: none;
+      display: inline-block;
+    }
+    details.cert-toggle summary::-webkit-details-marker {
+      display: none;
+    }
+    details.cert-toggle[open] summary {
+      margin-bottom: 0.35rem;
     }
 
     .edu-list {
@@ -542,11 +596,12 @@
     <div class="topnav-inner">
       <div class="brand">fahim-ling<span>.github.io</span></div>
       <div class="nav-links">
+        <a href="Fahim_Ahmed_Resume.pdf" class="nav-resume" target="_blank" rel="noopener">Resume (PDF)</a>
         <a href="#apps">AI Systems</a>
         <a href="#research">Research &amp; Data</a>
         <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
         <a href="#background">Background</a>
-        <a href="Fahim_Ahmed_Resume.pdf" class="nav-resume" target="_blank" rel="noopener">Resume (PDF)</a>
       </div>
     </div>
   </nav>
@@ -559,21 +614,19 @@
         <div class="handle-line"><span>Research Handle:</span> <code>fahim-ling</code></div>
       </div>
       <p class="subtitle">
-        Linguistics Undergrad (Kursk State University) · Low-Resource NLP Researcher · <strong>SYLHEX Initiative Creator</strong>
+        AI Data Specialist &amp; LLM Evaluator · Low-Resource NLP Researcher · <strong>SYLHEX Initiative Creator</strong>
       </p>
       <p class="hero-summary">
-        Designing human-verified linguistic datasets, Syloti Nagri (<code class="syloti">ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ</code>, <code>U+A800–U+A82F</code>) orthography protocols, and modular AI research workbenches that bridge low-resource languages with modern NLP pipelines.
+        I build human-verified datasets, Syloti Nagri (<code class="syloti">ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ</code>, <code>U+A800–U+A82F</code>) orthography tools, and evaluation workflows for Bengali, Sylheti, and multilingual NLP.
       </p>
       <div class="availability-box">
         <p><strong>Open to remote roles and collaborations in:</strong></p>
         <ul class="role-list">
-          <li>LLM Evaluation &amp; AI Quality (Red-Teaming &amp; QA)</li>
-          <li>AI Workflow &amp; Spec Design (Prototyping)</li>
-          <li>AI Training, RLHF &amp; Data Annotation (EN / BN / syl)</li>
-          <li>Bangla &amp; Sylheti Data Curation &amp; Linguistic QA</li>
-          <li>Multilingual Localization &amp; Translation (EN / BN / syl)</li>
-          <li>Low-Resource NLP &amp; Corpus Creation Research</li>
+          <li><strong>Low-Resource NLP &amp; Corpus Engineering:</strong> 5-way parallel datasets, Syloti Nagri tooling, and TSV/JSONL schemas (syl / EN / BN / RU / DE)</li>
+          <li><strong>AI Evaluation, RLHF &amp; Linguistic QA:</strong> LLM output auditing, red-teaming, rubric compliance, and fact-checking (EN / BN / syl)</li>
+          <li><strong>Multilingual Data &amp; Localization:</strong> Translation, transcription, and dialect QA (EN / BN / syl)</li>
         </ul>
+        <p style="margin-top: 0.45rem; font-size: 0.9rem;"><strong>Supporting Skills:</strong> AI workflow prototyping, Python TSV/JSONL validation scripting, and cultural adaptation.</p>
         <p><strong>Availability:</strong> Available immediately for remote, async, or contract collaborations with flexible scheduling across international time zones.</p>
       </div>
       <div class="actions">
@@ -581,7 +634,7 @@
         <a class="btn col-3" href="https://orcid.org/0009-0001-5383-1081" rel="me noopener" target="_blank">ORCID</a>
         <a class="btn col-3" href="https://www.linkedin.com/in/fahim-ling" rel="me noopener" target="_blank">LinkedIn</a>
         <a class="btn col-2" href="https://huggingface.co/fahim-ling" rel="me noopener" target="_blank">Hugging Face</a>
-        <!-- Google Scholar ডামি বাটন: অ্যাকাউন্ট তৈরি হলে নিচের <span> মুছে <a class="btn col-2" href="YOUR_SCHOLAR_URL" rel="me noopener" target="_blank">Google Scholar</a> বসাবে -->
+        <!-- Google Scholar placeholder: swap span for link once profile is live -->
         <span class="btn col-2 btn-soon" aria-disabled="true" title="Google Scholar profile coming soon">Google Scholar</span>
         <a class="btn col-2" href="https://sylhex-research.ai.studio/" rel="noopener" target="_blank">SYLHEX Research</a>
         <a class="btn primary col-2" href="mailto:contact.fahim.ling@gmail.com">Email Me</a>
@@ -596,12 +649,12 @@
           <span class="badge app">Flagship Live Web App · v4.0</span>
           <h3><a href="https://sylhex-research.ai.studio/" target="_blank" rel="noopener">SYLHEX Research — Multilingual NLP Corpus Workbench</a></h3>
           <p>
-            End-to-end linguistic curation and corpus engineering workbench built to author, validate, and synchronize human-verified Sylheti (<code>syl</code>) lexicons and 5-way parallel sentences across Indo-Aryan, Slavic, and Germanic families.
+            Linguistic curation and corpus workbench built to author, validate, and sync human-verified Sylheti (<code>syl</code>) lexicons and 5-way parallel sentences across Indo-Aryan, Slavic, and Germanic families.
           </p>
           <ul class="feature-list">
             <li><strong>Pure Semantic Key &amp; Schema Discipline:</strong> Enforces relational indexing (<code>lXXXXX_vXX</code>, <code>sXXXXX_vXX</code>), <code>snake_case</code> headers, and strict zero-hallucination missing-value rules (blank cells over synthetic guesses).</li>
-            <li><strong>Rule-Based Syloti Nagri &amp; Review Pipeline:</strong> Implements deterministic Syloti Nagri (<code>U+A800–U+A82F</code>) orthography transliteration (Nagril-T) and structured source segmentation feeding a strict human-verified review queue—never auto-publishing unverified machine translations.</li>
-            <li><strong>Resilient Persistence:</strong> Synchronizes verified corpora via Google Apps Script Drive bridging and chunked GitHub Vault backups.</li>
+            <li><strong>Rule-Based Syloti Nagri &amp; Review Pipeline:</strong> Implements deterministic Syloti Nagri (<code>U+A800–U+A82F</code>) orthography transliteration (Nagril-T) and structured source segmentation feeding a strict human-verified review queue, never auto-publishing unverified machine translations.</li>
+            <li><strong>Automated Backup &amp; Sync:</strong> Synchronizes verified corpora via Google Apps Script Drive bridging and chunked GitHub Vault backups.</li>
           </ul>
           <div class="card-links">
             <a href="https://sylhex-research.ai.studio/" target="_blank" rel="noopener">Launch Live App →</a>
@@ -611,14 +664,13 @@
 
         <div class="card">
           <span class="badge app">Live Web App · v1.8 (Active Expansion)</span>
-          <h3><a href="https://sylhex-strategist.ai.studio/" target="_blank" rel="noopener">SYLHEX Strategist — Modular Personal OS &amp; Research Environment</a></h3>
+          <h3><a href="https://sylhex-strategist.ai.studio/" target="_blank" rel="noopener">SYLHEX Strategist — Modular AI &amp; Research Workbench</a></h3>
           <p>
-            Multi-domain, offline-persistent personal operating system built on a customizable <strong>Module → Section → Subsection</strong> architecture with tri-lingual (EN / BN / RU) support—unifying technical workflows, academic study, creative writing, and cognitive practice.
+            Tri-lingual (EN / BN / RU), offline-persistent workbench built on a customizable <strong>Module → Section → Subsection</strong> architecture for AI evaluation, prompt testing, and technical knowledge management.
           </p>
           <ul class="feature-list">
-            <li><strong>Unified Multi-Domain Architecture:</strong> Houses dedicated, user-renamable modules spanning AI engineering, Python workflows, academia and knowledge bases, business strategy, literary drafting, and personal systems.</li>
-            <li><strong>Prompt Engineering &amp; Red-Team Suite:</strong> Provides an isolated owner vault for structured prompt experimentation, multi-model A/B benchmarking, and regression/red-team testing.</li>
-            <li><strong>Cognitive Drills &amp; Utility Engine:</strong> Combines an active focus/listening timer with turn-based strategy rooms, working-memory exercises (without unproven IQ claims), and tri-lingual practical numeracy.</li>
+            <li><strong>Prompt Engineering &amp; Red-Team Suite:</strong> Isolated owner vault for structured prompt experimentation, multi-model A/B benchmarking, and regression/red-team testing.</li>
+            <li><strong>Unified Technical Workspaces:</strong> Dedicated, user-renamable modules for AI engineering, Python data workflows, and academic knowledge bases.</li>
           </ul>
           <div class="card-links">
             <a href="https://sylhex-strategist.ai.studio/" target="_blank" rel="noopener">Launch Live App →</a>
@@ -627,13 +679,13 @@
         </div>
 
         <div class="card">
-          <span class="badge mobile">Android App · Local-First</span>
+          <span class="badge mobile">Side Project · Android Utility</span>
           <h3><a href="https://github.com/fahim-ling/sylhex-studio/releases" target="_blank" rel="noopener">SYLHEX Rivet</a></h3>
           <p>
-            Privacy-first, offline-ready Android focus and daily rhythm companion built with a local-first architecture. Combines structured Pomodoro timers (<code>25/5</code> Standard &amp; <code>50/10</code> Deep), session intention setting, integrated ambient focus listening, daily habit, medication, and prayer rhythm tracking, and task management with on-device insights.
+            Local-first Android focus and routine utility built to support structured daily study and research sessions.
           </p>
           <div class="card-links">
-            <a href="https://github.com/fahim-ling/sylhex-studio/releases" target="_blank" rel="noopener">Download APK (SYLHEX Studio) →</a>
+            <a href="https://github.com/fahim-ling/sylhex-studio/releases" target="_blank" rel="noopener">GitHub Releases →</a>
           </div>
         </div>
       </section>
@@ -645,12 +697,12 @@
           <span class="badge">Initial Release &amp; Ongoing Expansion · CC BY-NC 4.0</span>
           <h3><a href="https://huggingface.co/datasets/fahim-ling/Sylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP" target="_blank" rel="noopener">Sylheti–Bangla–English–Russian–German Parallel Corpus for NLP</a></h3>
           <p>
-            Foundational 5-way parallel dataset spanning Indo-Aryan, Slavic, and Germanic families across six scripts (including Syloti Nagri <code>U+A800–U+A82F</code> and scientific romanization), engineered for low-resource NLP and machine translation.
+            5-way parallel dataset spanning Indo-Aryan, Slavic, and Germanic families across six scripts (including Syloti Nagri <code>U+A800–U+A82F</code> and scientific romanization) for low-resource NLP and machine translation.
           </p>
           <ul class="feature-list">
-            <li><strong>Dual-Table Architecture (70:30 Allocation):</strong> Organized into two core relational files—<code>parallel_sentences.tsv</code> (70% sentence-level alignment) and <code>lexicons.tsv</code> (30% lexical alignment)—linked via Pure Semantic Keys (<code>sXXXXX_vXX</code> &amp; <code>lXXXXX_vXX</code>).</li>
+            <li><strong>Dual-Table Architecture (70:30 Allocation):</strong> Organized into two relational tables, <code>parallel_sentences.tsv</code> (70% sentence-level alignment) and <code>lexicons.tsv</code> (30% lexical alignment), linked via Pure Semantic Keys (<code>sXXXXX_vXX</code> &amp; <code>lXXXXX_vXX</code>).</li>
             <li><strong>Controlled Linguistic Metadata:</strong> Enforces <code>snake_case</code> headers and standardized closed sets for dialect region, register, domain, and phonological/Sylheti tonogenesis-aware variant annotations.</li>
-            <li><strong>Zero-Hallucination Policy:</strong> Strictly leaves unverified fields blank (<code>""</code>) rather than inserting synthetic placeholders or unverified machine output.</li>
+            <li><strong>Strict Missing-Value Rule:</strong> Leaves unverified fields blank (<code>""</code>) rather than inserting synthetic placeholders or unverified machine output.</li>
           </ul>
           <div class="sample-preview">
             <div class="sample-title">Verified Master TSV Sample Records</div>
@@ -820,9 +872,12 @@
               </table>
             </div>
           </div>
+          <p class="note" style="margin: 0.45rem 0 0.7rem;">
+            <strong>Automated QA:</strong> <code>parallel_corpus_qa.py</code> &amp; <code>test_parallel_corpus_qa.py</code> verify column alignment, duplicate keys, and Syloti Nagri / Cyrillic Unicode ranges.
+          </p>
           <div class="card-links">
-            <a href="https://huggingface.co/datasets/fahim-ling/Sylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP" target="_blank" rel="noopener">Hugging Face Dataset →</a> ·
-            <a href="https://github.com/fahim-ling/Sylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP" target="_blank" rel="noopener">GitHub (Samples &amp; Schema) →</a>
+            <a href="https://huggingface.co/datasets/fahim-ling/Sylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP" target="_blank" rel="noopener">Hugging Face Dataset →</a>
+            <a href="https://github.com/fahim-ling/Sylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP" target="_blank" rel="noopener">GitHub (Samples, Schema &amp; Python QA) →</a>
           </div>
         </div>
 
@@ -830,14 +885,17 @@
           <span class="badge">Phase 1 — Schema Validation (v1.4) &amp; n=1 Exploratory Pilot</span>
           <h3><a href="https://fahim-ling.github.io/cognitive-state-stylometry-multilingual-code-switching-lrl-syl/" target="_blank" rel="noopener">Cognitive-State Stylometry &amp; Multilingual Code-Switching in a Low-Resource Language (<code>syl</code>)</a></h3>
           <p>
-            Dual-table relational architecture (<code>cognitive_events.tsv</code> &amp; <code>narrative_stylometry.tsv</code>) exploring multilingual code-switching, stylometry, and Sylheti tonogenesis across <code>syl</code>, <code>bn</code>, <code>en</code>, and <code>ru</code> using adapted proficiency baselines on high-resource control languages.
+            Dual-table relational architecture (<code>cognitive_events.tsv</code> &amp; <code>narrative_stylometry.tsv</code>) with automated Python <code>v1.4</code> schema validation, exploring multilingual code-switching, stylometry, and Sylheti tonogenesis across <code>syl</code>, <code>bn</code>, <code>en</code>, and <code>ru</code> using within-language proficiency baselines.
           </p>
           <div class="method-note">
-            <strong>Methodological Scope:</strong> “Cognitive-State” in this framework refers strictly to behavioral and textual proxies (event-logged linguistic and stylometric indicators)—not direct neuro-cognitive or clinical instruments such as EEG or fMRI.
+            <strong>Methodological Scope:</strong> “Cognitive-State” in this framework refers strictly to behavioral and textual proxies (event-logged linguistic and stylometric indicators), rather than direct neuro-cognitive or clinical instruments such as EEG or fMRI.
           </div>
+          <p class="note" style="margin: 0.45rem 0 0.7rem;">
+            <strong>Schema QA:</strong> <code>validate_tsv.py</code> &amp; <code>test_validate_tsv.py</code> enforce <code>v1.4</code> closed-set enums, semicolon-ordered states, and duplicate-free keys.
+          </p>
           <div class="card-links">
-            <a href="https://fahim-ling.github.io/cognitive-state-stylometry-multilingual-code-switching-lrl-syl/" target="_blank" rel="noopener">Research Showcase Page →</a> ·
-            <a href="https://github.com/fahim-ling/cognitive-state-stylometry-multilingual-code-switching-lrl-syl" target="_blank" rel="noopener">Showcase Repository →</a>
+            <a href="https://fahim-ling.github.io/cognitive-state-stylometry-multilingual-code-switching-lrl-syl/" target="_blank" rel="noopener">Research Showcase Page →</a>
+            <a href="https://github.com/fahim-ling/cognitive-state-stylometry-multilingual-code-switching-lrl-syl" target="_blank" rel="noopener">GitHub (Schema &amp; Python QA) →</a>
           </div>
         </div>
       </section>
@@ -852,7 +910,7 @@
               <span class="tag">Low-Resource NLP</span>
               <span class="tag">Syloti Nagri / Unicode (<span class="syloti">ꠍꠤꠟꠐ</span>)</span>
               <span class="tag">Stylometry &amp; Code-Switching</span>
-              <span class="tag">Critical Thinking &amp; System Auditing</span>
+              <span class="tag">LLM Output Evaluation &amp; QA</span>
               <span class="tag">Prompt Engineering &amp; Red-Teaming</span>
               <span class="tag">Python (Data Handling)</span>
               <span class="tag">C (Foundations)</span>
@@ -860,7 +918,7 @@
               <span class="tag">Termux / CLI &amp; Local LLM Testing</span>
               <span class="tag">Hugging Face Datasets</span>
               <span class="tag">AI-Assisted Prototyping</span>
-              <span class="tag">Translation (EN / BN / RU)</span>
+              <span class="tag">Translation (EN / BN / syl)</span>
             </div>
           </div>
 
@@ -876,6 +934,60 @@
               <span class="tag">Latin (Beginner / A1)</span>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section id="certifications">
+        <h2>Certifications</h2>
+        <div class="card" style="padding-top: 0.75rem; padding-bottom: 0.85rem;">
+          <ul class="cert-list">
+            <li class="cert-row">
+              <span class="cert-title">Prompt Engineering</span>
+              <span class="cert-right">Sololearn · Sep 2025 · <a href="https://www.sololearn.com/certificates/CC-EO9OKBCO" target="_blank" rel="noopener">Verify ↗</a></span>
+            </li>
+            <li class="cert-row">
+              <span class="cert-title">Ethical AI Foundations</span>
+              <span class="cert-right">Sololearn · Sep 2025 · <a href="https://www.sololearn.com/certificates/CC-SLUCRV7W" target="_blank" rel="noopener">Verify ↗</a></span>
+            </li>
+            <li class="cert-row">
+              <span class="cert-title">AI-Powered A/B Testing</span>
+              <span class="cert-right">Sololearn · Sep 2025 · <a href="https://www.sololearn.com/certificates/CC-DYTYRC3C" target="_blank" rel="noopener">Verify ↗</a></span>
+            </li>
+            <li class="cert-row">
+              <span class="cert-title">Agentic Workflows</span>
+              <span class="cert-right">Sololearn · May 2026 · <a href="https://www.sololearn.com/certificates/CC-ZLPGEGQC" target="_blank" rel="noopener">Verify ↗</a></span>
+            </li>
+          </ul>
+
+          <details class="cert-toggle">
+            <summary>View all 10 credentials ▾</summary>
+            <ul class="cert-list" style="border-top: 1px solid var(--border); padding-top: 0.25rem;">
+              <li class="cert-row">
+                <span class="cert-title">Research with AI</span>
+                <span class="cert-right">Sololearn · Sep 2025 · <a href="https://www.sololearn.com/certificates/CC-YHWXDJRH" target="_blank" rel="noopener">Verify ↗</a></span>
+              </li>
+              <li class="cert-row">
+                <span class="cert-title">Project Planning with AI</span>
+                <span class="cert-right">Sololearn · Sep 2025 · <a href="https://www.sololearn.com/certificates/CC-CTEXWW2W" target="_blank" rel="noopener">Verify ↗</a></span>
+              </li>
+              <li class="cert-row">
+                <span class="cert-title">Vibe Coding</span>
+                <span class="cert-right">Sololearn · Sep 2025 · <a href="https://www.sololearn.com/certificates/CC-KEW6NQ44" target="_blank" rel="noopener">Verify ↗</a></span>
+              </li>
+              <li class="cert-row">
+                <span class="cert-title">Critical Thinking in the Age of AI</span>
+                <span class="cert-right">Sololearn · Apr 2026 · <a href="https://www.sololearn.com/certificates/CC-H7NNOL8P" target="_blank" rel="noopener">Verify ↗</a></span>
+              </li>
+              <li class="cert-row">
+                <span class="cert-title">Growth Mindset in the Age of AI</span>
+                <span class="cert-right">Sololearn · Apr 2026 · <a href="https://www.sololearn.com/certificates/CC-HYM0L1AN" target="_blank" rel="noopener">Verify ↗</a></span>
+              </li>
+              <li class="cert-row">
+                <span class="cert-title">Tech for Everyone</span>
+                <span class="cert-right">Sololearn · Sep 2025 · <a href="https://www.sololearn.com/certificates/CC-WVAZP6F3" target="_blank" rel="noopener">Verify ↗</a></span>
+              </li>
+            </ul>
+          </details>
         </div>
       </section>
 
@@ -895,7 +1007,7 @@
             </li>
           </ul>
           <p class="note" style="margin-bottom: 0;">
-            <strong>Teaching &amp; Communication (2022 – 2024):</strong> Private English Tutor &amp; Volunteer English Language Assistant in Bangladesh—designing interactive lessons and conversation clubs.
+            <strong>Teaching &amp; Communication (2022 – 2024):</strong> Private English Tutor &amp; Volunteer English Language Assistant in Bangladesh, designing interactive lessons and conversation clubs.
           </p>
         </div>
       </section>
