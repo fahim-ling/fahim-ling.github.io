@@ -240,18 +240,50 @@
       padding: 1.25rem 0.75rem 2.25rem;
     }
 
-    /* Hero: Left 50% Editorial Header */
+    /* Hero: Editorial Header + Centered Right-Side Seamless Avatar */
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.95rem;
+    }
     .hero-identity {
       display: inline-flex;
       flex-direction: column;
       align-items: stretch;
-      max-width: 100%;
-      margin-bottom: 0.95rem;
+      max-width: calc(100% - 114px);
+      min-width: 0;
+    }
+    .hero-avatar-wrap {
+      flex-shrink: 0;
+      width: 104px;
+      height: 104px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-avatar {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      border-radius: 50%;
+      filter: contrast(1.05) brightness(0.96) saturate(0.85);
+      -webkit-mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 46%, rgba(0, 0, 0, 0.65) 64%, rgba(0, 0, 0, 0) 80%);
+      mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 46%, rgba(0, 0, 0, 0.65) 64%, rgba(0, 0, 0, 0) 80%);
+      pointer-events: none;
+      user-select: none;
     }
     @media (min-width: 640px) {
       .hero-identity {
         display: flex;
-        width: 50%;
+        width: 52%;
+        max-width: calc(100% - 156px);
+      }
+      .hero-avatar-wrap {
+        width: 132px;
+        height: 132px;
       }
     }
     .status-pill {
@@ -278,7 +310,8 @@
       flex-shrink: 0;
     }
     h1 {
-      font-size: clamp(2.35rem, 7.6vw, 3rem);
+      align-self: flex-start;
+      font-size: clamp(2.1rem, 7.1vw, 3rem);
       font-weight: 800;
       letter-spacing: -0.025em;
       line-height: 1.08;
@@ -654,15 +687,20 @@
 
   <div class="container">
     <header>
-      <div class="hero-identity">
-        <div class="status-pill"><span class="status-dot"></span> Open to Remote AI, NLP &amp; Linguistics Roles</div>
-        <h1>Fahim Ahmed</h1>
-        <div class="handle-line"><span>Research Handle:</span> <span class="handle-id">fahim-ling</span></div>
-        <p class="subtitle">
-          <span class="sub-line">AI Data Specialist &amp; LLM Evaluator</span>
-          <span class="sub-line">Low-Resource NLP &amp; Corpus Builder</span>
-          <span class="sub-line">SYLHEX /ˈsɪl.hɛks/ Initiative Creator</span>
-        </p>
+      <div class="hero-top">
+        <div class="hero-identity">
+          <div class="status-pill"><span class="status-dot"></span> Open to Remote AI, NLP &amp; Linguistics Roles</div>
+          <h1>Fahim Ahmed</h1>
+          <div class="handle-line"><span>Research Handle:</span> <span class="handle-id">fahim-ling</span></div>
+          <p class="subtitle">
+            <span class="sub-line">AI Data Specialist &amp; LLM Evaluator</span>
+            <span class="sub-line">Low-Resource NLP &amp; Corpus Builder</span>
+            <span class="sub-line">SYLHEX /ˈsɪl.hɛks/ Initiative Creator</span>
+          </p>
+        </div>
+        <div class="hero-avatar-wrap">
+          <img class="hero-avatar" src="avatar.jpg" onerror="this.onerror=null;this.src='data:image/jpeg;base64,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';" alt="Fahim Ahmed" loading="eager" decoding="async" />
+        </div>
       </div>
       <p class="hero-summary">
         Coming from Sylhet, Bangladesh, I wanted my mother tongue, Sylheti, and its classical Syloti Nagri script to have a real place in modern AI, not stay confined to old manuscripts. As a linguistics student and AI data builder, I focus on verified multilingual datasets and LLM evaluation workflows, while exploring two ongoing questions: how human cognition and stress shape multilingual code-switching, and how traditional Syloti Nagri ‘Flower Punctuation’ can be preserved cleanly in Unicode and NLP.
@@ -1084,24 +1122,49 @@
   </div>
   <script>
     (function alignHeroLines() {
+      var pill = document.querySelector('.hero-identity .status-pill');
       var h1 = document.querySelector('.hero-identity h1');
       var lines = document.querySelectorAll('.hero-identity .sub-line');
       if (!h1 || !lines.length) return;
+      function matchWidth(el, target, minFs) {
+        el.style.fontSize = '';
+        el.style.letterSpacing = '';
+        var fs = parseFloat(getComputedStyle(el).fontSize);
+        while (el.getBoundingClientRect().width > target && fs > minFs) {
+          fs -= 0.25;
+          el.style.fontSize = fs + 'px';
+        }
+        var diff = target - el.getBoundingClientRect().width;
+        var chars = el.textContent.trim().length - 1;
+        if (diff > 0.5 && chars > 0) {
+          var baseLs = parseFloat(getComputedStyle(el).letterSpacing) || 0;
+          el.style.letterSpacing = (baseLs + diff / chars).toFixed(3) + 'px';
+        }
+      }
+      function fitHeading(el, target) {
+        el.style.fontSize = '';
+        el.style.letterSpacing = '';
+        var fs = parseFloat(getComputedStyle(el).fontSize);
+        while (el.getBoundingClientRect().width < target - 0.5 && fs < 56) {
+          fs += 0.25;
+          el.style.fontSize = fs + 'px';
+        }
+        while (el.getBoundingClientRect().width > target && fs > 18) {
+          fs -= 0.25;
+          el.style.fontSize = fs + 'px';
+        }
+        var diff = target - el.getBoundingClientRect().width;
+        var chars = el.textContent.trim().length - 1;
+        if (diff > 0.3 && chars > 0) {
+          var baseLs = parseFloat(getComputedStyle(el).letterSpacing) || 0;
+          el.style.letterSpacing = (baseLs + diff / chars).toFixed(3) + 'px';
+        }
+      }
       function fit() {
-        var target = h1.getBoundingClientRect().width;
+        var target = pill ? pill.getBoundingClientRect().width : h1.getBoundingClientRect().width;
+        fitHeading(h1, target);
         lines.forEach(function (el) {
-          el.style.fontSize = '';
-          el.style.letterSpacing = '0px';
-          var fs = parseFloat(getComputedStyle(el).fontSize);
-          while (el.getBoundingClientRect().width > target && fs > 10) {
-            fs -= 0.25;
-            el.style.fontSize = fs + 'px';
-          }
-          var diff = target - el.getBoundingClientRect().width;
-          var chars = el.textContent.trim().length - 1;
-          if (diff > 0.5 && chars > 0) {
-            el.style.letterSpacing = (diff / chars).toFixed(3) + 'px';
-          }
+          matchWidth(el, target, 10);
         });
       }
       fit();
