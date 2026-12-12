@@ -240,24 +240,26 @@
       padding: 1.25rem 0.75rem 2.25rem;
     }
 
-    /* Hero: Editorial Header + Centered Right-Side Seamless Avatar */
+    /* Hero: Exact 50-50 Split Grid + Centered Right-Side Seamless Avatar */
     .hero-top {
-      display: flex;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       align-items: center;
-      gap: 0.65rem;
+      gap: 0;
       margin-bottom: 0.95rem;
     }
     .hero-identity {
-      display: inline-flex;
+      display: flex;
       flex-direction: column;
       align-items: stretch;
-      max-width: calc(100% - 114px);
+      width: 100%;
+      max-width: 100%;
       min-width: 0;
     }
     .hero-avatar-wrap {
-      flex-shrink: 0;
-      width: 104px;
-      height: 104px;
+      width: 116px;
+      height: 116px;
+      justify-self: center;
       margin: 0 auto;
       display: flex;
       align-items: center;
@@ -276,14 +278,9 @@
       user-select: none;
     }
     @media (min-width: 640px) {
-      .hero-identity {
-        display: flex;
-        width: 52%;
-        max-width: calc(100% - 156px);
-      }
       .hero-avatar-wrap {
-        width: 132px;
-        height: 132px;
+        width: 146px;
+        height: 146px;
       }
     }
     .status-pill {
@@ -292,7 +289,7 @@
       justify-content: center;
       gap: 0.35rem;
       width: 100%;
-      font-size: clamp(0.62rem, 1.95vw, 0.76rem);
+      font-size: clamp(0.45rem, 1.95vw, 0.76rem);
       font-weight: 500;
       color: #99f6e4;
       background: rgba(45, 212, 191, 0.07);
@@ -319,12 +316,10 @@
       white-space: nowrap;
     }
     .handle-line {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      width: 100%;
-      gap: 0.38rem;
-      font-size: 0.88rem;
+      display: inline-block;
+      align-self: flex-start;
+      font-size: clamp(0.64rem, 2.2vw, 0.88rem);
+      white-space: nowrap;
       color: var(--muted);
     }
     .handle-id {
@@ -607,11 +602,11 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 0.75rem;
+      gap: 0.5rem;
       padding: 0.48rem 0;
       border-bottom: 1px solid var(--border);
-      font-size: 0.94rem;
-      flex-wrap: wrap;
+      font-size: clamp(0.82rem, 2.5vw, 0.94rem);
+      flex-wrap: nowrap;
     }
     .cert-row:last-child {
       border-bottom: none;
@@ -619,11 +614,13 @@
     .cert-title {
       color: #f3f7fb;
       font-weight: 600;
+      min-width: 0;
     }
     .cert-right {
       color: var(--muted);
-      font-size: 0.82rem;
+      font-size: clamp(0.72rem, 2.2vw, 0.82rem);
       white-space: nowrap;
+      flex-shrink: 0;
     }
     details.cert-toggle {
       margin-top: 0.55rem;
@@ -703,7 +700,7 @@
         </div>
       </div>
       <p class="hero-summary">
-        Coming from Sylhet, Bangladesh, I wanted my mother tongue, Sylheti, and its classical Syloti Nagri script to have a real place in modern AI, not stay confined to old manuscripts. As a linguistics student and AI data builder, I focus on verified multilingual datasets and LLM evaluation workflows, while exploring two ongoing questions: how human cognition and stress shape multilingual code-switching, and how traditional Syloti Nagri ‘Flower Punctuation’ can be preserved cleanly in Unicode and NLP.
+        Coming from Sylhet, Bangladesh, I wanted my mother tongue, Sylheti, and its classical Syloti Nagri script to belong in modern AI, not just old manuscripts. As a linguistics student and AI data builder, I focus on verified multilingual datasets and LLM evaluation workflows, while exploring two questions: how human cognition and stress shape multilingual code-switching, and how Syloti Nagri ‘Flower Punctuation’ can be preserved cleanly in Unicode and NLP.
       </p>
       <div class="availability-box">
         <p><strong>Open to remote roles and collaborations in:</strong></p>
@@ -756,7 +753,7 @@
           <span class="badge app">Live Web App · Active Expansion</span>
           <h3>
             <a href="https://sylhex-strategist.ai.studio/" target="_blank" rel="noopener">SYLHEX Strategist</a>
-            <span class="card-subtitle">All-in-One Modular Personal OS &amp; AI Workspace</span>
+            <span class="card-subtitle">All-in-One Modular Personal OS &amp; Workspace</span>
           </h3>
           <p>
             An offline-ready personal workspace built on a flexible <strong>Module → Section → Subsection</strong> structure to organize daily study, projects, and AI experimentation in one place, with EN / BN / RU interface support.
@@ -773,7 +770,10 @@
 
         <div class="card">
           <span class="badge mobile">Side Project · Android Utility</span>
-          <h3><a href="https://github.com/fahim-ling/sylhex-studio/releases" target="_blank" rel="noopener">SYLHEX Rivet</a></h3>
+          <h3>
+            <a href="https://github.com/fahim-ling/sylhex-studio/releases" target="_blank" rel="noopener">SYLHEX Rivet</a>
+            <span class="card-subtitle">Offline-First Focus &amp; Habit Companion</span>
+          </h3>
           <p>
             A minimalist, lightweight Android utility built for distraction-free study and daily routines. It pairs a simple habit tracker and focus timer with built-in binaural beats for deep concentration, running completely offline with no accounts or clutter.
           </p>
@@ -1095,7 +1095,7 @@
       </section>
 
       <section id="background">
-        <h2>Academic &amp; Teaching Background</h2>
+        <h2>Academic, Teaching &amp; Civic Background</h2>
         <div class="card">
           <ul class="edu-list">
             <li>
@@ -1109,8 +1109,11 @@
               <strong>Higher Secondary Certificate (HSC · Humanities)</strong> — Gobindagonj Abdul Haque Smrity College, Bangladesh (2020 – 2022)
             </li>
           </ul>
-          <p class="note" style="margin-bottom: 0;">
+          <p class="note" style="margin-bottom: 0.45rem;">
             <strong>Teaching &amp; Communication (2022 – 2024):</strong> Private English Tutor &amp; Volunteer English Language Assistant in Bangladesh, designing interactive lessons and conversation clubs.
+          </p>
+          <p class="note" style="margin-bottom: 0;">
+            <strong>Civic Service &amp; Field Operations:</strong> Trained under Bangladesh Ansar &amp; VDP, with field experience in protocol compliance, crowd coordination, and national election duty operations.
           </p>
         </div>
       </section>
@@ -1122,10 +1125,12 @@
   </div>
   <script>
     (function alignHeroLines() {
+      var identity = document.querySelector('.hero-identity');
       var pill = document.querySelector('.hero-identity .status-pill');
       var h1 = document.querySelector('.hero-identity h1');
+      var handle = document.querySelector('.hero-identity .handle-line');
       var lines = document.querySelectorAll('.hero-identity .sub-line');
-      if (!h1 || !lines.length) return;
+      if (!identity || !h1 || !lines.length) return;
       function matchWidth(el, target, minFs) {
         el.style.fontSize = '';
         el.style.letterSpacing = '';
@@ -1141,15 +1146,15 @@
           el.style.letterSpacing = (baseLs + diff / chars).toFixed(3) + 'px';
         }
       }
-      function fitHeading(el, target) {
+      function fitRange(el, target, minFs, maxFs) {
         el.style.fontSize = '';
         el.style.letterSpacing = '';
         var fs = parseFloat(getComputedStyle(el).fontSize);
-        while (el.getBoundingClientRect().width < target - 0.5 && fs < 56) {
+        while (el.getBoundingClientRect().width < target - 0.5 && fs < maxFs) {
           fs += 0.25;
           el.style.fontSize = fs + 'px';
         }
-        while (el.getBoundingClientRect().width > target && fs > 18) {
+        while (el.getBoundingClientRect().width > target && fs > minFs) {
           fs -= 0.25;
           el.style.fontSize = fs + 'px';
         }
@@ -1161,10 +1166,19 @@
         }
       }
       function fit() {
-        var target = pill ? pill.getBoundingClientRect().width : h1.getBoundingClientRect().width;
-        fitHeading(h1, target);
+        var target = identity.getBoundingClientRect().width;
+        if (pill) {
+          pill.style.fontSize = '';
+          var pfs = parseFloat(getComputedStyle(pill).fontSize);
+          while (pill.scrollWidth > target && pfs > 6.5) {
+            pfs -= 0.25;
+            pill.style.fontSize = pfs + 'px';
+          }
+        }
+        fitRange(h1, target, 14, 56);
+        if (handle) fitRange(handle, target, 7.5, 18);
         lines.forEach(function (el) {
-          matchWidth(el, target, 10);
+          matchWidth(el, target, 7.5);
         });
       }
       fit();
