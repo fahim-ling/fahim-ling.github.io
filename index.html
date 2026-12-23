@@ -434,10 +434,10 @@
       margin-bottom: 0.22rem;
     }
 
-    /* Mathematically Proportional 3-over-2 Action Grid (100% Width) */
+    /* Mathematically Symmetric 2x4 Action Grid (8 Equal 50% Buttons) */
     .actions {
       display: grid;
-      grid-template-columns: repeat(6, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 0.5rem;
       width: 100%;
     }
@@ -469,8 +469,8 @@
       border-color: var(--accent);
     }
     .btn.primary:hover { background: #5eead4; }
-    .btn.col-3 { grid-column: span 2; }
-    .btn.col-2 { grid-column: span 3; }
+    .btn.col-3 { grid-column: span 1; }
+    .btn.col-2 { grid-column: span 1; }
 
     /* Sections & Cards */
     h2 {
@@ -780,14 +780,15 @@
         <p><strong>Availability:</strong> Available immediately for remote, async, or contract work across international time zones.</p>
       </div>
       <div class="actions">
-        <a class="btn col-3" href="https://github.com/fahim-ling" rel="me noopener" target="_blank">GitHub</a>
-        <a class="btn col-3" href="https://orcid.org/0009-0001-5383-1081" rel="me noopener" target="_blank">ORCID</a>
-        <a class="btn col-3" href="https://www.linkedin.com/in/fahim-ling" rel="me noopener" target="_blank">LinkedIn</a>
-        <a class="btn col-2" href="https://huggingface.co/fahim-ling" rel="me noopener" target="_blank">Hugging Face</a>
+        <a class="btn" href="https://github.com/fahim-ling" rel="me noopener" target="_blank">GitHub</a>
+        <a class="btn" href="https://huggingface.co/fahim-ling" rel="me noopener" target="_blank">Hugging Face</a>
+        <a class="btn" href="https://www.linkedin.com/in/fahim-ling" rel="me noopener" target="_blank">LinkedIn</a>
+        <a class="btn" href="https://orcid.org/0009-0001-5383-1081" rel="me noopener" target="_blank">ORCID</a>
+        <a class="btn" href="https://sylhex.pages.dev/" rel="noopener" target="_blank">Website</a>
+        <a class="btn" href="https://sylhex-research.ai.studio/" rel="noopener" target="_blank">SYLHEX Research</a>
         <!-- Google Scholar placeholder: swap span for link once profile is live -->
-        <span class="btn col-2 btn-soon" aria-disabled="true" title="Google Scholar profile coming soon">Google Scholar</span>
-        <a class="btn col-2" href="https://sylhex-research.ai.studio/" rel="noopener" target="_blank">SYLHEX Research</a>
-        <a class="btn primary col-2" href="mailto:contact.fahim.ling@gmail.com">Email Me</a>
+        <span class="btn btn-soon" aria-disabled="true" title="Google Scholar profile coming soon">Google Scholar</span>
+        <a class="btn primary" href="mailto:contact.fahim.ling@gmail.com">Email Me</a>
       </div>
     </header>
 
@@ -798,14 +799,14 @@
         <div class="card featured">
           <span class="badge app">Flagship Live Web App</span>
           <h3>
-            <a href="https://sylhex-research.ai.studio/" target="_blank" rel="noopener">SYLHEX Research (v4.1)</a>
+            <a href="https://sylhex-research.ai.studio/" target="_blank" rel="noopener">SYLHEX Research</a>
             <span class="card-subtitle">Multilingual NLP Corpus Workbench</span>
           </h3>
           <p>
             A web app I built to write, check, and sync my Sylheti (<code>syl</code>) lexicon, 5-way parallel corpus, and separate research labs without mixing schemas.
           </p>
           <ul class="feature-list">
-            <li><strong>Syloti Nagri &amp; Unicode Tools:</strong> Includes a rule-based Syloti Nagri (<code>U+A800–U+A82F</code>) transliterator (Nagril-T), keeps raw and normalized manuscript text separate, and leaves missing cells blank instead of guessing.</li>
+            <li><strong>Syloti Nagri &amp; Unicode Tools:</strong> Includes offline rule-based tools for Syloti Nagri (<code>U+A800–U+A82F</code>) transliteration (Nagril-T) and tonal romanization (Roman-T), separates raw and normalized text, and leaves missing cells blank.</li>
             <li><strong>Separate Databases &amp; Sync:</strong> Keeps the public read-only <code>IndexedDB</code> view separate from private researcher storage, with Google Drive backup and GitHub Vault sync.</li>
             <li><strong>Public Lab Lineup:</strong> Runs four public labs — <strong>NLP Lab</strong>, <strong>CogStyle Lab</strong>, <strong>SylotiLens Lab</strong>, and <strong>PragmaFriction Lab</strong> — each with its own Pure Semantic Key IDs (<code>lXXXXX_vXX</code>, <code>sXXXXX_vXX</code>) and manual review queue.</li>
           </ul>
@@ -818,7 +819,7 @@
         <div class="card">
           <span class="badge app">Live Web App · Active Expansion</span>
           <h3>
-            <a href="https://sylhex-strategist.ai.studio/" target="_blank" rel="noopener">SYLHEX Strategist (v1.8)</a>
+            <a href="https://sylhex-strategist.ai.studio/" target="_blank" rel="noopener">SYLHEX Strategist</a>
             <span class="card-subtitle">Modular Personal Workspace (EN / BN / RU)</span>
           </h3>
           <p>
