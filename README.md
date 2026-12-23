@@ -14,7 +14,7 @@ This repository is the main index for my research and software projects (`fahim-
 
 ## 📌 Research Scope & Active Projects
 
-Hello! I mostly work on **Sylheti (`syl`, Syloti Nagri `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ`, `U+A800–U+A82F`)**, putting together parallel datasets and annotation schemas by hand and checking each entry as I go. Alongside that, I look at multilingual code-switching, historical punctuation in Syloti Nagri manuscripts, and how AI models handle cross-cultural pragmatics. Everything listed here is still growing and gets updated as new data is checked.
+Hello, I mostly work on my **Sylheti (`syl`, Syloti Nagri `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ`, `U+A800–U+A82F`)**, putting together parallel datasets and annotation schemas by hand and checking each entry as I go. Alongside that, I look at multilingual code-switching, historical punctuation in Syloti Nagri manuscripts, and how AI models handle cross-cultural pragmatics. Everything listed here is still growing and gets updated as new data is checked.
 
 ### 📂 Research & Dataset Index
 
