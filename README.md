@@ -1,40 +1,44 @@
 # Fahim Ahmed (`fahim-ling`) — Research & Portfolio Portal
 
 > [!NOTE]
-> **Live Portal:** [https://fahim-ling.github.io/](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.github.io%2F)  
-> **Researcher:** **Fahim Ahmed** (*Ahmed, Fahim* · Research Handle: [fahim-ling](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling) / *Fahim ling*)  
+> **Live Portal:** https://fahim-ling.github.io/  
+> **SYLHEX Website:** https://sylhex.pages.dev/  
+> **Researcher:** **Fahim Ahmed** (*Ahmed, Fahim* · Handle: [`fahim-ling`](https://github.com/fahim-ling))  
 > **Academic Status:** Undergraduate Linguistics Student *(Kursk State University, Russia)* · Low-Resource NLP Researcher · Founder of **SYLHEX**  
-> **Contact:** [`contact.fahim.ling@gmail.com`](mailto:contact.fahim.ling@gmail.com) · [LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Ffahim-ling)  
-> **License:** [CC BY-NC 4.0](https://www.google.com/search?q=https%3A%2F%2Fcreativecommons.org%2Flicenses%2Fby-nc%2F4.0%2F) *(Documentation, Schemas & Datasets)* · `MIT` *(Portal Source Code)*
+> **ORCID:** [0009-0001-5383-1081](https://orcid.org/0009-0001-5383-1081)  
+> **Contact:** [`contact.fahim.ling@gmail.com`](mailto:contact.fahim.ling@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fahim-ling)  
+> **Licenses:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) *(Docs, Schemas & Datasets)* · [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) *(Validator Code & Track 2 Utilities)* · `MIT` *(Portal Source Code)*
 
-Welcome to the independent research and portfolio portal (`fahim-ling.github.io`) of **Fahim Ahmed (`fahim-ling`)**. This repository serves as the central index for my ongoing work in **Computational Linguistics (CL)**, **Low-Resource Natural Language Processing (NLP)**, **Behavioral/Textual Stylometry**, and **AI-Assisted System Prototyping**.
+This repository is the main index for my research and software projects (`fahim-ling.github.io`). I work on computational linguistics, low-resource NLP, stylometry, and AI evaluation, and I build small tools to manage my own data.
 
 ## 📌 Research Scope & Active Projects
 
-My research focuses on building structured, human-verified linguistic resources for underrepresented languages—primarily **Sylheti (`syl`, Syloti Nagri `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ`, `U+A800–U+A82F`)**—by bridging them with high-resource languages across distinct language families. All listed projects are **active, ongoing works-in-progress** undergoing iterative expansion and validation.
+I mostly work on **Sylheti (`syl`, Syloti Nagri `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ`, `U+A800–U+A82F`)**, putting together parallel datasets and annotation schemas by hand and checking each entry as I go. Alongside that, I look at multilingual code-switching, historical punctuation in Syloti Nagri manuscripts, and how AI models handle cross-cultural pragmatics. Everything listed here is still growing and gets updated as new data is checked.
 
 ### 📂 Research & Dataset Index
 
-| Project & Identifier | Languages & Scripts | Current Stage & Technical Scope | Public Links |
+| Project & Repository | Languages / Scope | Current Stage & What It Covers | Public Links |
 | :--- | :--- | :--- | :--- |
-| **5-Way Multilingual Parallel Corpus** (`Sylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP`) | `syl` (Syloti Nagri `U+A800–U+A82F`, Bangla script, Scientific Romanization), `bn`, `en`, `ru`, `de` | **Initial Release & Ongoing Expansion:** Dual-table architecture with a **70:30 canonical allocation**—`parallel_sentences.tsv` (70% sentence-level alignment, `sXXXXX_vXX`) and `lexicons.tsv` (30% lexical alignment, `lXXXXX_vXX`)—featuring `snake_case` headers, zero-hallucination missing-value rules (`""`), and controlled dialect, register, domain, and phonological/Sylheti tonogenesis-aware annotations. | [Hugging Face (Full Dataset)](https://www.google.com/search?q=https%3A%2F%2Fhuggingface.co%2Fdatasets%2Ffahim-ling%2FSylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP) · [GitHub (Samples \& Schema)](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2FSylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP) |
-| **Cognitive-State Stylometry & Multilingual Code-Switching in a Low-Resource Language (`syl`)** (`cognitive-state-stylometry-multilingual-code-switching-lrl-syl`) | `syl`, `bn`, `en`, `ru` | **Phase 1 — Schema Validation (`v1.4`) & `n=1` Exploratory Pilot:** Dual-table relational architecture (`cognitive_events.tsv` & `narrative_stylometry.tsv`) exploring multilingual code-switching, stylometry, and Sylheti tonogenesis using adapted proficiency baselines on high-resource control languages. | [Research Showcase Page](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.github.io%2Fcognitive-state-stylometry-multilingual-code-switching-lrl-syl%2F) · [Showcase Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2Fcognitive-state-stylometry-multilingual-code-switching-lrl-syl) |
+| **5-Way Multilingual Parallel Corpus** (`Sylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP`) | `syl` (Syloti Nagri `U+A800–U+A82F`, Bangla script, Scientific Romanization), `bn`, `en`, `ru`, `de` | **Initial Release & Ongoing Expansion:** Two TSV tables (**70:30 split**): `parallel_sentences.tsv` (`sXXXXX_vXX`) and `lexicons.tsv` (`lXXXXX_vXX`). Uses `snake_case` headers, blank cells (`""`) for missing values, and notes on dialect, register, domain, and Sylheti tone. | [Hugging Face](https://huggingface.co/datasets/fahim-ling/Sylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP) · [GitHub](https://github.com/fahim-ling/Sylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP) |
+| **CogStyle: Cognitive-State Stylometry, Multilingual Code-Switching & Human-Energy-Aware AI Interaction** (`cog-style`) | `syl`, `bn`, `en`, `ru` | **Phase 1 — Schema `v1.5` & Exploratory `n=1` Pilot:** Three TSV tables (`cognitive_events.tsv`, `narrative_stylometry.tsv`, `ai_response_friction.tsv`) looking at psycholinguistics, AuDHD, and low-resource language use, plus logging non-crisis AI responses that miss context or drain energy. Validator scripts are under Apache-2.0. | [Showcase Page](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.github.io%2Fcog-style%2F) · [GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2Fcog-style) |
+| **SylotiLens: Historical Punctuation and Scribal Stylometry in Syloti Nagri with OpenType Rendering Diagnostics and Tooling** (`syloti-lens`) | `syl` (Syloti Nagri `U+A800–U+A82F`) | **Dual-Track Active Schema:** **Track 1 (`schema/`, CC BY-NC 4.0):** 7-mark historical *Puthi* punctuation list (`꠨ ꠩ ꠪ ꠫ ⁕ । ॥`) and non-destructive normalization. **Track 2 (`rendering/`, Apache-2.0):** OpenType shaping checks and font test table for Hasanta (`U+A806`, `U+A82C`). | [Showcase Page](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.github.io%2Fsyloti-lens%2F) · [GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2Fsyloti-lens) |
+| **PragmaFriction: Cross-Cultural Pragmatic Friction with Epistemic Reality-Check Schemas** (`pragma-friction`) | `syl`, `bn`, `en` (multilingual) | **Dual-Track Early Schema (`v0.2.0`):** **Track 1 (`schema/`, CC BY-NC 4.0):** Cross-cultural pragmatic friction cases, rebuttal probes, and model run logs. **Track 2 (`reality_check/`, Apache-2.0):** General claim and evidence schemas across 6 epistemic classes. | [Showcase Page](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.github.io%2Fpragma-friction%2F) · [GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2Fpragma-friction) |
 
 > [!IMPORTANT]
-> **Methodological Scope:** “Cognitive-State” in the stylometry framework refers strictly to **behavioral and textual proxies** (event-logged linguistic and stylometric indicators)—not direct neuro-cognitive or clinical instruments such as EEG or fMRI. Core private working vaults remain isolated for data integrity and privacy protection.
+> **Methodological Scope:** In **CogStyle**, “cognitive-state” only means **observable behavior, energy load, and writing patterns**, not clinical diagnosis or brain imaging (EEG/fMRI). The AI-friction log does not cover acute self-harm or medical emergencies; it only looks at everyday, high-pressure problem-solving. Working databases (`-db`) and backups (`-vault`) stay private (`All Rights Reserved`).
 
 ### 🛠️ Applied AI & Software Systems
 
 | Application | Description | Access |
 | :--- | :--- | :--- |
-| **SYLHEX Research** (`v4.0`) | End-to-end multilingual NLP corpus workbench built to author, validate, and synchronize human-verified Sylheti (`syl`) lexicons and 5-way parallel sentences. Enforces Pure Semantic Key indexing, deterministic Syloti Nagri (`U+A800–U+A82F`) transliteration (`Nagril-T`), structured source segmentation feeding a strict human-verified review queue (never auto-publishing unverified machine translations), Google Apps Script Drive bridging, and chunked GitHub Vault persistence. *(Source code maintained in a private repository.)* | [Launch Live App](https://www.google.com/search?q=https%3A%2F%2Fsylhex-research.ai.studio%2F) |
-| **SYLHEX Strategist** (`v1.8`) | Multi-domain, offline-persistent personal operating system built on a customizable `Module → Section → Subsection` architecture with tri-lingual (`EN / BN / RU`) support—unifying technical and Python workflows, academia and knowledge bases, business strategy, literary drafting, an isolated prompt engineering & red-team evaluation suite, and cognitive drills (without unproven IQ claims). *(Source code maintained in a private repository.)* | [Launch Live App](https://sylhex-strategist.ai.studio/) |
-| **SYLHEX Rivet** *(Android · Local-First)* | Privacy-first, offline-ready Android focus and daily rhythm companion combining structured Pomodoro timers (`25/5` Standard & `50/10` Deep), session intention setting, integrated ambient focus listening, daily habit, medication, and prayer rhythm tracking, and task management with on-device insights. Distributed via **SYLHEX Studio**. | [Download APK (SYLHEX Studio)](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2Fsylhex-studio%2Freleases) |
+| **SYLHEX Research** (`v4.1`) | Web app I built to write, check, and sync my Sylheti (`syl`) lexicon, 5-way parallel corpus, and separate research labs (**NLP Lab**, **CogStyle Lab**, **SylotiLens Lab**, and **PragmaFriction Lab**). Includes Pure Semantic Key IDs, a rule-based Syloti Nagri transliterator (`Nagril-T`), manual review queues, Google Drive backup, and GitHub Vault sync. *(Private source repository.)* | [Launch Live App](https://sylhex-research.ai.studio/) |
+| **SYLHEX Strategist** (`v1.8`) | Offline-first personal workspace in English, Bengali, and Russian using a `Module → Section → Subsection` layout for study notes, Python workflows, drafting, prompt testing, red-teaming, and daily planning. *(Private source repository.)* | [Launch Live App](https://sylhex-strategist.ai.studio/) |
+| **SYLHEX Rivet** *(Android · Local-First)* | Offline Android app for focus and daily routines. Combines Pomodoro timers (`25/5` and `50/10`), session goals, focus audio, habit, medication, and prayer tracking, and a task list stored on the device. Distributed via **SYLHEX Studio**. | [Download APK](https://github.com/fahim-ling/sylhex-studio/releases) |
 
 ## 🧠 Core Capabilities, Languages & Background
 
-* **Linguistics, AI & Technical Skills:** Corpus & Schema Design, Low-Resource NLP, Syloti Nagri / Unicode (`ꠍꠤꠟꠐ`), Stylometry & Code-Switching, Critical Thinking & System Auditing, Prompt Engineering & Red-Teaming, Python (Data Handling), C (Foundations), HTML & Git/GitHub, Termux / CLI & Local LLM Testing, Hugging Face Datasets, AI-Assisted Prototyping, Translation (`EN / BN / RU`).
-* **Languages:** Bengali (Native / C2), Sylheti (Native · `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ`), English (Fluent / B2+), Russian (Intermediate / B1), Arabic (Basic / A2), German (Beginner / A1), Latin (Beginner / A1).
+* **Linguistics, AI & Technical Skills:** Corpus & Schema Design, Low-Resource NLP, Syloti Nagri / Unicode (`ꠍꠤꠟꠐ`), Stylometry & Code-Switching, System Auditing, Prompt Engineering & Red-Teaming, Python (Data Handling & TSV Validation), C (Foundations), HTML & Git/GitHub, Termux / CLI & Local LLM Testing, Hugging Face Datasets, AI-Assisted Prototyping, Translation (`EN / BN / RU`).
+* **Languages:** Bengali (Native / C2), Sylheti (Native · `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ`), English (Fluent / B2+), Russian (Intermediate / B1), Arabic (Basic / A2), German (Beginner / A1), Latin (Intermediate Reading).
 * **Academic & Teaching Background:**
   * **Bachelor’s in Linguistics** — Kursk State University (KSU), Russia *(2025 – Present)* · Coursework: English Linguistics, Phonetics, Morphology, Language Teaching Methods.
   * **Preparatory Program (Russian Language)** — Kursk State Agrarian University, Russia *(2024 – 2025)*.
@@ -43,41 +47,42 @@ My research focuses on building structured, human-verified linguistic resources 
 
 ## 📐 Data Engineering & Methodological Standards
 
-* **Pure Semantic Key (PSK) & Relational Indexing:** Uses hierarchical identifiers (`lXXXXX_vXX`, `sXXXXX_vXX`, `cXXXXX_eXX`, `nXXXXX_vXX`) to connect lexical concepts, parallel sentences, event logs, and stylometric samples cleanly without document drift.
-* **Strict Missing-Value Policy (No Synthetic Imputation):** Unverified or missing linguistic forms and metadata cells are left strictly blank (`""` / `\t\t`) rather than filled with synthetic placeholders (`NaN`, `Null`, `N/A`) or unverified machine translations.
-* **Epistemic Transparency & Privacy Boundaries:** Single-case (`n=1`) exploratory pilot schemas are explicitly scoped for methodological validation and hypothesis generation—not clinical or population-level claims. Public repositories share frameworks, schemas, and anonymized demo samples (`CC BY-NC 4.0`), while raw working vaults remain strictly private.
+* **Pure Semantic Key (PSK) & Relational Indexing:** IDs like `lXXXXX_vXX`, `sXXXXX_vXX`, `cXXXXX_eXX`, `nXXXXX_vXX`, and `aXXXXX_rXX` link words, sentences, event logs, writing samples, and model test runs without breaking cross-references.
+* **Blank Over Fillers:** If a cell is missing or not checked yet, I leave it blank (`""` / `\t\t`) instead of filling it with `NaN`, `null`, `N/A`, or unchecked machine translation.
+* **Open-Core Licensing & Privacy Split:** Public repos share schemas, docs (`CC BY-NC 4.0`), and reusable validators or Track 2 tools (`Apache License 2.0`), while working databases (`-db`) and backups (`-vault`) stay private (`All Rights Reserved`).
 
 ## 🗂️ Portal Structure & Ecosystem Separation
 
-* **`index.html`:** Search-engine and Schema.org (`JSON-LD`) optimized web frontend hosted at `https://fahim-ling.github.io/`.
-* **`README.md`:** Human-readable academic index, methodological overview, and citation reference.
-* **`sitemap.xml` & `robots.txt`:** Search engine crawl and indexing directives.
+* **`index.html`:** The main web page hosted at `https://fahim-ling.github.io/` with Schema.org (`JSON-LD`) metadata for search engines.
+* **`README.md`:** A readable overview of my projects, methods, and citation details.
+* **`sitemap.xml` & `robots.txt`:** Standard files for search engine indexing.
 
 ## 🤝 Collaboration & Contributing
 
-* **Controlled Integrity:** To prevent data contamination and schema drift, repositories are maintained with strict access controls; unsolicited Pull Requests are not accepted without prior discussion.
-* **Academic & Engineering Inquiries:** Researchers and engineering teams interested in low-resource NLP, Syloti Nagri digitization, or AI application prototyping are welcome to reach out via Email or LinkedIn.
+* **Controlled Integrity:** To keep the data consistent, please open an issue or email me before sending a Pull Request.
+* **Academic & Engineering Inquiries:** If you work on low-resource NLP, Syloti Nagri, or AI evaluation and want to talk, feel free to email me or message me on LinkedIn.
 
 ## 🔗 Profiles & Contact
 
+* **SYLHEX Website:** https://sylhex.pages.dev/
+* **Research Portal:** https://fahim-ling.github.io/
+* **ORCID:** https://orcid.org/0009-0001-5383-1081
+* **GitHub (`fahim-ling`):** https://github.com/fahim-ling
+* **Hugging Face (`fahim-ling`):** https://huggingface.co/fahim-ling
+* **LinkedIn:** https://www.linkedin.com/in/fahim-ling
 * **Email:** [`contact.fahim.ling@gmail.com`](mailto:contact.fahim.ling@gmail.com)
-* **Research Portal:** [https://fahim-ling.github.io/](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.github.io%2F)
-* **LinkedIn:** [https://www.linkedin.com/in/fahim-ling](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Ffahim-ling)
-* **GitHub (`fahim-ling`):** [https://github.com/fahim-ling](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling)
-* **Hugging Face (`fahim-ling`):** [https://huggingface.co/fahim-ling](https://www.google.com/search?q=https%3A%2F%2Fhuggingface.co%2Ffahim-ling)
 
 ## 📜 License & Attribution
 
-* **Portal Documentation, Schemas & Datasets:** Licensed under the **[Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://www.google.com/search?q=https%3A%2F%2Fcreativecommons.org%2Flicenses%2Fby-nc%2F4.0%2F)**. Non-commercial academic sharing and adaptation are permitted with explicit attribution to **Fahim Ahmed (`fahim-ling`)**.
-* **Portal HTML/CSS Template Code:** Licensed under the **MIT License**.
-* **Private Research Vaults & Raw Logs:** **All Rights Reserved**.
+* **Portal Documentation, Schemas & Datasets:** [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/) with attribution to **Fahim Ahmed (`fahim-ling`)**.
+* **Validation Scripts & Track 2 Utilities (`rendering/`, `reality_check/`):** [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+* **Portal HTML/CSS Template Code:** `MIT` License.
+* **Private Research Vaults & Raw Logs (`-db`, `-vault`):** **All Rights Reserved**.
 
 ## 📋 Citation
 
-If you reference this portal, methodological framework, or data architecture in your work, please cite it as follows:
-
 **APA Format:**
-> Ahmed, F. (2026). *Fahim Ahmed (fahim-ling) — Research & Portfolio Portal*. GitHub Pages. [https://fahim-ling.github.io/](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.github.io%2F)
+> Ahmed, F. (2026). *Fahim Ahmed (fahim-ling) — Research & Portfolio Portal*. GitHub Pages. https://fahim-ling.github.io/
 
 **BibTeX Format:**
 ```bibtex
