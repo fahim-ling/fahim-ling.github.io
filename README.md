@@ -1,10 +1,11 @@
-# Fahim Ahmed (`fahim-ling`) — Research & Portfolio Portal
+# Fahim Ahmed (`fahim-ling`) — Portfolio Portal
 
 > [!NOTE]
 > **Live Portal:** https://fahim-ling.github.io/  
 > **SYLHEX Website:** https://sylhex.pages.dev/  
 > **Researcher:** **Fahim Ahmed** (*Ahmed, Fahim* · Handle: [`fahim-ling`](https://github.com/fahim-ling))  
-> **Academic Status:** Undergraduate Linguistics Student *(Kursk State University, Russia)* · Low-Resource NLP Researcher · Founder of **SYLHEX**  
+> **Academic Status:** Undergraduate Linguistics Student *(Kursk State University, Russia)* <br>Low-Resource NLP Researcher
+<br>Founder of **SYLHEX Intuitive**  
 > **ORCID:** [0009-0001-5383-1081](https://orcid.org/0009-0001-5383-1081)  
 > **Contact:** [`contact.fahim.ling@gmail.com`](mailto:contact.fahim.ling@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fahim-ling)  
 > **Licenses:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) *(Docs, Schemas & Datasets)* · [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) *(Validator Code & Track 2 Utilities)* · `MIT` *(Portal Source Code)*
@@ -13,7 +14,7 @@ This repository is the main index for my research and software projects (`fahim-
 
 ## 📌 Research Scope & Active Projects
 
-I mostly work on **Sylheti (`syl`, Syloti Nagri `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ`, `U+A800–U+A82F`)**, putting together parallel datasets and annotation schemas by hand and checking each entry as I go. Alongside that, I look at multilingual code-switching, historical punctuation in Syloti Nagri manuscripts, and how AI models handle cross-cultural pragmatics. Everything listed here is still growing and gets updated as new data is checked.
+Hello! I mostly work on **Sylheti (`syl`, Syloti Nagri `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ`, `U+A800–U+A82F`)**, putting together parallel datasets and annotation schemas by hand and checking each entry as I go. Alongside that, I look at multilingual code-switching, historical punctuation in Syloti Nagri manuscripts, and how AI models handle cross-cultural pragmatics. Everything listed here is still growing and gets updated as new data is checked.
 
 ### 📂 Research & Dataset Index
 
