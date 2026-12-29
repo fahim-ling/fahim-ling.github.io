@@ -1,7 +1,7 @@
 # Fahim Ahmed (`fahim-ling`) — Research & Portfolio Portal
 
 > [!NOTE]
-> **Live Portal:** https://fahim-ling.github.io/  
+> **Live Portal:** https://fahim-ling.me/  
 > **SYLHEX Website:** https://sylhex.pages.dev/  
 > **Researcher:** **Fahim Ahmed** (*Ahmed, Fahim* · Handle: [`fahim-ling`](https://github.com/fahim-ling))  
 > **Academic Status:** Undergraduate Linguistics Student *(Kursk State University, Russia)* · Low-Resource NLP Researcher · Founder of **SYLHEX**  
@@ -9,7 +9,7 @@
 > **Contact:** [`contact.fahim.ling@gmail.com`](mailto:contact.fahim.ling@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fahim-ling)  
 > **Licenses:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) *(Docs, Schemas & Datasets)* · [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) *(Validator Code & Track 2 Utilities)* · `MIT` *(Portal Source Code)*
 
-This repository is the main index for my research and software projects (`fahim-ling.github.io`). I work on computational linguistics, low-resource NLP, stylometry, and AI evaluation, and I build small tools to manage my own data.
+This repository is the main index for my research and software projects (`fahim-ling.me`). I work on computational linguistics, low-resource NLP, stylometry, and AI evaluation, and I build small tools to manage my own data.
 
 ## Research Scope & Active Projects
 
@@ -20,9 +20,9 @@ I mostly work on **Sylheti (`syl`, Syloti Nagri `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ
 | Project & Repository | Languages / Scope | Current Stage & What It Covers | Public Links |
 | :--- | :--- | :--- | :--- |
 | **5-Way Multilingual Parallel Corpus** (`Sylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP`) | `syl` (Syloti Nagri `U+A800–U+A82F`, Bangla script, Scientific Romanization), `bn`, `en`, `ru`, `de` | **Initial Release & Ongoing Expansion:** Two TSV tables (**70:30 split**): `parallel_sentences.tsv` (`sXXXXX_vXX`) and `lexicons.tsv` (`lXXXXX_vXX`). Uses `snake_case` headers, blank cells (`""`) for missing values, and notes on dialect, register, domain, and Sylheti tone. | [Hugging Face](https://huggingface.co/datasets/fahim-ling/Sylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP) · [GitHub](https://github.com/fahim-ling/Sylheti-Bangla-English-Russian-German-Parallel-Corpus-for-NLP) |
-| **CogStyle: Cognitive-State Stylometry, Multilingual Code-Switching & Human-Energy-Aware AI Interaction** (`cog-style`) | `syl`, `bn`, `en`, `ru` | **Phase 1 — Schema `v1.5` & Exploratory `n=1` Pilot:** Three TSV tables (`cognitive_events.tsv`, `narrative_stylometry.tsv`, `ai_response_friction.tsv`) looking at psycholinguistics, AuDHD, and low-resource language use, plus logging non-crisis AI responses that miss context or drain energy. Validator scripts are under Apache-2.0. | [Showcase Page](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.github.io%2Fcog-style%2F) · [GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2Fcog-style) |
-| **SylotiLens: Historical Punctuation and Scribal Stylometry in Syloti Nagri with OpenType Rendering Diagnostics and Tooling** (`syloti-lens`) | `syl` (Syloti Nagri `U+A800–U+A82F`) | **Dual-Track Active Schema:** **Track 1 (`schema/`, CC BY-NC 4.0):** 7-mark historical *Puthi* punctuation list (`꠨ ꠩ ꠪ ꠫ ⁕ । ॥`) and non-destructive normalization. **Track 2 (`rendering/`, Apache-2.0):** OpenType shaping checks and font test table for Hasanta (`U+A806`, `U+A82C`). | [Showcase Page](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.github.io%2Fsyloti-lens%2F) · [GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2Fsyloti-lens) |
-| **PragmaFriction: Cross-Cultural Pragmatic Friction with Epistemic Reality-Check Schemas** (`pragma-friction`) | `syl`, `bn`, `en` (multilingual) | **Dual-Track Early Schema (`v0.2.0`):** **Track 1 (`schema/`, CC BY-NC 4.0):** Cross-cultural pragmatic friction cases, rebuttal probes, and model run logs. **Track 2 (`reality_check/`, Apache-2.0):** General claim and evidence schemas across 6 epistemic classes. | [Showcase Page](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.github.io%2Fpragma-friction%2F) · [GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2Fpragma-friction) |
+| **CogStyle: Cognitive-State Stylometry, Multilingual Code-Switching & Human-Energy-Aware AI Interaction** (`cog-style`) | `syl`, `bn`, `en`, `ru` | **Phase 1 — Schema `v1.5` & Exploratory `n=1` Pilot:** Three TSV tables (`cognitive_events.tsv`, `narrative_stylometry.tsv`, `ai_response_friction.tsv`) looking at psycholinguistics, AuDHD, and low-resource language use, plus logging non-crisis AI responses that miss context or drain energy. Validator scripts are under Apache-2.0. | [Showcase Page](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.me%2Fcog-style%2F) · [GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2Fcog-style) |
+| **SylotiLens: Historical Punctuation and Scribal Stylometry in Syloti Nagri with OpenType Rendering Diagnostics and Tooling** (`syloti-lens`) | `syl` (Syloti Nagri `U+A800–U+A82F`) | **Dual-Track Active Schema:** **Track 1 (`schema/`, CC BY-NC 4.0):** 7-mark historical *Puthi* punctuation list (`꠨ ꠩ ꠪ ꠫ ⁕ । ॥`) and non-destructive normalization. **Track 2 (`rendering/`, Apache-2.0):** OpenType shaping checks and font test table for Hasanta (`U+A806`, `U+A82C`). | [Showcase Page](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.me%2Fsyloti-lens%2F) · [GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2Fsyloti-lens) |
+| **PragmaFriction: Cross-Cultural Pragmatic Friction with Epistemic Reality-Check Schemas** (`pragma-friction`) | `syl`, `bn`, `en` (multilingual) | **Dual-Track Early Schema (`v0.2.0`):** **Track 1 (`schema/`, CC BY-NC 4.0):** Cross-cultural pragmatic friction cases, rebuttal probes, and model run logs. **Track 2 (`reality_check/`, Apache-2.0):** General claim and evidence schemas across 6 epistemic classes. | [Showcase Page](https://www.google.com/search?q=https%3A%2F%2Ffahim-ling.me%2Fpragma-friction%2F) · [GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2Fpragma-friction) |
 
 > [!IMPORTANT]
 > **Methodological Scope:** In **CogStyle**, “cognitive-state” only means **observable behavior, energy load, and writing patterns**, not clinical diagnosis or brain imaging (EEG/fMRI). The AI-friction log does not cover acute self-harm or medical emergencies; it only looks at everyday, high-pressure problem-solving. Working databases (`-db`) and backups (`-vault`) stay private (`All Rights Reserved`).
@@ -53,7 +53,7 @@ I mostly work on **Sylheti (`syl`, Syloti Nagri `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ
 
 ## Portal Structure & Ecosystem Separation
 
-* **`index.html`:** The main web page hosted at `https://fahim-ling.github.io/` with Schema.org (`JSON-LD`) metadata for search engines.
+* **`index.html`:** The main web page hosted at `https://fahim-ling.me/` with Schema.org (`JSON-LD`) metadata for search engines.
 * **`README.md`:** A readable overview of my projects, methods, and citation details.
 * **`sitemap.xml` & `robots.txt`:** Standard files for search engine indexing.
 
@@ -65,7 +65,7 @@ I mostly work on **Sylheti (`syl`, Syloti Nagri `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ
 ## Profiles & Contact
 
 * **SYLHEX Website:** https://sylhex.pages.dev/
-* **Research Portal:** https://fahim-ling.github.io/
+* **Research Portal:** https://fahim-ling.me/
 * **ORCID:** https://orcid.org/0009-0001-5383-1081
 * **GitHub (`fahim-ling`):** https://github.com/fahim-ling
 * **Hugging Face (`fahim-ling`):** https://huggingface.co/fahim-ling
@@ -82,7 +82,7 @@ I mostly work on **Sylheti (`syl`, Syloti Nagri `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ
 ## Citation
 
 **APA Format:**
-> Ahmed, F. (2026). *Fahim Ahmed (fahim-ling) — Research & Portfolio Portal*. GitHub Pages. https://fahim-ling.github.io/
+> Ahmed, F. (2026). *Fahim Ahmed (fahim-ling) — Research & Portfolio Portal*. GitHub Pages. https://fahim-ling.me/
 
 **BibTeX Format:**
 ```bibtex
@@ -91,6 +91,6 @@ I mostly work on **Sylheti (`syl`, Syloti Nagri `ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ
   title        = {Fahim Ahmed (fahim-ling) --- Research \& Portfolio Portal},
   year         = {2026},
   publisher    = {GitHub Pages},
-  howpublished = {\url{https://fahim-ling.github.io/}}
+  howpublished = {\url{https://fahim-ling.me/}}
 }
 ```

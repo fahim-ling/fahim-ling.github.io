@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fahim-ling.github.io/sitemap.xml
+Sitemap: https://fahim-ling.me/sitemap.xml
