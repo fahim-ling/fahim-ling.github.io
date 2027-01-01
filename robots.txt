@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /Fahim_Ahmed_Resume.pdf
 
 Sitemap: https://fahim-ling.me/sitemap.xml
